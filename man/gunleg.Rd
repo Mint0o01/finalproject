@@ -3,18 +3,18 @@
 \docType{data}
 \name{gunleg}
 \alias{gunleg}
-\title{data from RAND corporation on historical record of state legislatures actions on firearms control}
+\title{RAND state firearm policy records}
 \format{
-data.frame
+A data frame with 1,902 rows and 23 fields. The analyses use
+State, Law.ID, Law.Class, Effect, Type.of.Change and Effective.Date.Year.
+}
+\source{
+\href{https://www.rand.org/pubs/tools/TLA243-2-v4.html}{RAND State Firearm Law Database}
 }
 \usage{
 data(gunleg)
 }
 \description{
-data from RAND corporation on historical record of state legislatures actions on firearms control
-}
-\note{
-This data.frame has dates, statute text extracts, and interpretive categories.
-The dataset was retrieved from \href{https://www.rand.org/pubs/tools/TLA243-2-v4.html}{RAND corporation site}
+A single statute can generate multiple implementation records.
 }
 \keyword{datasets}
