@@ -2,6 +2,10 @@
 title: "State firearm-law changes and firearm mortality, 2014–2024"
 author: "Yumin Min"
 date: "2026-11-18"
+vignette: |
+  %\VignetteIndexEntry{State firearm-law changes and firearm mortality, 2014-2024}
+  %\VignetteEngine{quarto::html}
+  %\VignetteEncoding{UTF-8}
 format:
   html:
     toc: true
@@ -59,3 +63,9 @@ Each article will include data provenance, descriptive statistics for the variab
 ## Limitations
 
 The RAND file records laws and their classifications; it does not measure how consistently a policy is enforced or how many people it affects. My net count gives each implementation equal weight, so it is a simple summary rather than a validated measure of overall state firearm policy. The mortality outcome is aggregated at the state level and combines different intents. State-level associations cannot be read as individual-level relationships, and unmeasured changes within states may still explain part of an observed association. I will keep these limits visible when presenting the results.
+
+## AI-assisted review
+
+On December 18, 2026, I used ChatGPT to review the existing November proposal. The review covered language, statistical terminology, and how the research question relates to the planned model. The prompt for this review, translated into English, was
+
+> Please review my research proposal for grammatical errors, clarity, and academic tone. Suggest improvements to its logical flow and identify any imprecise statistical terminology. Preserve my original research question, methodology, and ideas. Explain your suggested revisions without rewriting the entire proposal.
