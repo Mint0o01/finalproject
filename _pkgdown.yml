@@ -1,4 +1,28 @@
 url: https://mint0o01.github.io/finalproject/
 template:
   bootstrap: 5
-
+  bslib:
+    primary: "#115D60"
+    link-color: "#12666A"
+    navbar-light-bg: "#EDF5F3"
+navbar:
+  structure:
+    left: [policy, mortality, proposal, reference]
+    right: [search, github]
+  components:
+    policy:
+      text: Policy changes
+      href: articles/gunleg.html
+    mortality:
+      text: Mortality
+      href: articles/firearm-mortality.html
+    proposal:
+      text: Proposal
+      href: articles/proposal.html
+reference:
+- title: Analysis functions
+  contents: [policy_counts, link_mortality, estimate_models]
+- title: Project data
+  contents: [gunleg, cdcfiremort]
+- title: Other course datasets
+  contents: [cdcmurd, waterborne]

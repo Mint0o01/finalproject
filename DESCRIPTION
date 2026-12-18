@@ -1,17 +1,17 @@
 Package: finalproject
-Title: BST260 Final Project
-Version: 0.0.2
+Title: State Firearm Policy Changes and Mortality
+Version: 0.1.0
 Authors@R:
     person(given = "Yumin",
            family = "Min",
            role = c("aut", "cre"),
            email = "ymin1@hsph.harvard.edu")
-Description: Provides the data and website infrastructure for a final project
-    in Harvard BST260, Fall 2026. It includes the public health datasets supplied
-    with the course project template. The accompanying website will document
-    research questions, data provenance, analyses, findings, and limitations.
+Description: Counts recorded firearm policy implementations by state and
+    year, links those counts to subsequent age-adjusted mortality rates,
+    and estimates within-state associations for 2014 to 2024.
 Depends: R (>= 4.5.0)
-Suggests: knitr, testthat, rmarkdown, pkgdown, quarto
+Imports: fixest (>= 0.14.2)
+Suggests: knitr, rmarkdown, pkgdown, quarto, ggplot2
 License: Artistic-2.0
 VignetteBuilder: quarto
 Encoding: UTF-8

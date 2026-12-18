@@ -4,3 +4,6 @@
 ^\.Rproj\.user$
 ^.*\.Rproj$
 ^vignettes/\.quarto$
+^LICENSE$
+^vignettes/(instructions|stubs)\.qmd$
+^vignettes/showpages[12]\.jpg$
