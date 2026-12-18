@@ -2,7 +2,9 @@
 
 ### All vignettes
 
-- [Instructions for BST260 projects,
-  2026](https://mint0o01.github.io/finalproject/articles/instructions.md):
-- [Stubs for BST260 projects,
-  2026](https://mint0o01.github.io/finalproject/articles/stubs.md):
+- [Firearm mortality after state law
+  changes](https://mint0o01.github.io/finalproject/articles/firearm-mortality.md):
+- [When did states implement firearm
+  laws?](https://mint0o01.github.io/finalproject/articles/gunleg.md):
+- [State firearm-law changes and firearm mortality,
+  2014–2024](https://mint0o01.github.io/finalproject/articles/proposal.md):
