@@ -5,17 +5,22 @@
 #' @docType data
 "cdcmurd"
 
-#' data from CDC on rates of mortality by firearm by state by year
-#' @note This data frame describes murder rates over time in the 50 states and D.C. 
-#' The dataset is available at [https://www.cdc.gov/nchs/state-stats/deaths/firearms.html](https://www.cdc.gov/nchs/state-stats/deaths/firearms.html)
-#' @format data.frame
+#' Age-adjusted firearm mortality by jurisdiction and year
+#'
+#' CDC/NCHS firearm mortality across all intents. Each observation reports
+#' a rate per 100,000 residents and the corresponding death count.
+#' @format A data frame with 612 rows and five columns: YEAR, Location,
+#'   Death.Rate, Deaths. and URL. Covers 2005 and 2014 to 2024.
+#' @source [CDC/NCHS](https://www.cdc.gov/nchs/state-stats/deaths/firearms.html)
 #' @docType data
 "cdcfiremort"
 
-#' data from RAND corporation on historical record of state legislatures actions on firearms control
-#' @note This data.frame has dates, statute text extracts, and interpretive categories.
-#' The dataset was retrieved from [RAND corporation site](https://www.rand.org/pubs/tools/TLA243-2-v4.html)
-#' @format data.frame
+#' RAND state firearm policy records
+#'
+#' A single statute can generate multiple implementation records.
+#' @format A data frame with 1,902 rows and 23 fields. The analyses use
+#'   State, Law.ID, Law.Class, Effect, Type.of.Change and Effective.Date.Year.
+#' @source [RAND State Firearm Law Database](https://www.rand.org/pubs/tools/TLA243-2-v4.html)
 #' @docType data
 "gunleg"
 
