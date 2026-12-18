@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">finalproject</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.0.2</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.1.0</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -15,12 +15,10 @@
     </button>
 
     <div id="navbar" class="collapse navbar-collapse ms-3">
-      <ul class="navbar-nav me-auto"><li class="active nav-item"><a class="nav-link" href="../reference/index.html">Reference</a></li>
-<li class="nav-item dropdown">
-  <button class="nav-link dropdown-toggle" type="button" id="dropdown-articles" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true">Articles</button>
-  <ul class="dropdown-menu" aria-labelledby="dropdown-articles"><li><a class="dropdown-item" href="../articles/instructions.html">Instructions for BST260 projects, 2026</a></li>
-    <li><a class="dropdown-item" href="../articles/stubs.html">Stubs for BST260 projects, 2026</a></li>
-  </ul></li>
+      <ul class="navbar-nav me-auto"><li class="nav-item"><a class="nav-link" href="../articles/gunleg.html">Policy changes</a></li>
+<li class="nav-item"><a class="nav-link" href="../articles/firearm-mortality.html">Mortality</a></li>
+<li class="nav-item"><a class="nav-link" href="../articles/proposal.html">Proposal</a></li>
+<li class="active nav-item"><a class="nav-link" href="../reference/index.html">Reference</a></li>
       </ul><ul class="navbar-nav"><li class="nav-item"><form class="form-inline" role="search">
  <input class="form-control" type="search" name="search-input" id="search-input" autocomplete="off" aria-label="Search site" placeholder="Search for" data-search-index="../search.json"></form></li>
 <li class="nav-item"><a class="external-link nav-link" href="https://github.com/Mint0o01/finalproject/" aria-label="GitHub"><span class="fa fab fa-github fa-lg"></span></a></li>
@@ -36,7 +34,7 @@
     </div>
 
     <div class="section level2">
-      <h2 id="all-functions">All functions<a class="anchor" aria-label="anchor" href="#all-functions"></a></h2>
+      <h2 id="analysis-functions">Analysis functions<a class="anchor" aria-label="anchor" href="#analysis-functions"></a></h2>
 
 
 
@@ -47,12 +45,58 @@
 
       <dl><dt>
 
+          <code><a href="policy_counts.html">policy_counts()</a></code>
+
+        </dt>
+        <dd>Count policy events by jurisdiction and effective year</dd>
+
+        <dt>
+
+          <code><a href="link_mortality.html">link_mortality()</a></code>
+
+        </dt>
+        <dd>Link a policy year to the next calendar year of mortality</dd>
+
+        <dt>
+
+          <code><a href="estimate_models.html">estimate_models()</a></code>
+
+        </dt>
+        <dd>Fit the primary model and three sensitivity specifications</dd>
+      </dl></div><div class="section level2">
+      <h2 id="project-data">Project data<a class="anchor" aria-label="anchor" href="#project-data"></a></h2>
+
+
+
+      <dl></dl></div><div class="section level2">
+
+
+
+
+      <dl><dt>
+
+          <code><a href="gunleg.html">gunleg</a></code>
+
+        </dt>
+        <dd>RAND state firearm policy records</dd>
+
+        <dt>
+
           <code><a href="cdcfiremort.html">cdcfiremort</a></code>
 
         </dt>
-        <dd>data from CDC on rates of mortality by firearm by state by year</dd>
+        <dd>Age-adjusted firearm mortality by jurisdiction and year</dd>
+      </dl></div><div class="section level2">
+      <h2 id="other-course-datasets">Other course datasets<a class="anchor" aria-label="anchor" href="#other-course-datasets"></a></h2>
 
-        <dt>
+
+
+      <dl></dl></div><div class="section level2">
+
+
+
+
+      <dl><dt>
 
           <code><a href="cdcmurd.html">cdcmurd</a></code>
 
@@ -61,19 +105,13 @@
 
         <dt>
 
-          <code><a href="gunleg.html">gunleg</a></code>
-
-        </dt>
-        <dd>data from RAND corporation on historical record of state legislatures actions on firearms control</dd>
-
-        <dt>
-
           <code><a href="waterborne.html">waterborne</a></code>
 
         </dt>
         <dd>data from CDC on waterborne and foodborne illness events</dd>
       </dl></div>
-  </main></div>
+  </main><aside class="col-md-3"><nav id="toc" aria-label="Table of contents"><h2>On this page</h2>
+    </nav></aside></div>
 
 
     <footer><div class="pkgdown-footer-left">

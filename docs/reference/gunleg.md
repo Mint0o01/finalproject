@@ -1,7 +1,6 @@
-# data from RAND corporation on historical record of state legislatures actions on firearms control
+# RAND state firearm policy records
 
-data from RAND corporation on historical record of state legislatures
-actions on firearms control
+A single statute can generate multiple implementation records.
 
 ## Usage
 
@@ -11,10 +10,10 @@ data(gunleg)
 
 ## Format
 
-data.frame
+A data frame with 1,902 rows and 23 fields. The analyses use State,
+Law.ID, Law.Class, Effect, Type.of.Change and Effective.Date.Year.
 
-## Note
+## Source
 
-This data.frame has dates, statute text extracts, and interpretive
-categories. The dataset was retrieved from [RAND corporation
-site](https://www.rand.org/pubs/tools/TLA243-2-v4.html)
+[RAND State Firearm Law
+Database](https://www.rand.org/pubs/tools/TLA243-2-v4.html)
